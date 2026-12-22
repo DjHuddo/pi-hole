@@ -1,0 +1,10 @@
+# OPTIONAL: aggressive YouTube hard-block
+# WARNING: these are not ad-only domains. Blocking them can make YouTube
+# videos, thumbnails, sign-in, embeds, or the entire site/app fail.
+# Pi-hole cannot reliably separate YouTube ads from video delivery at DNS level.
+youtube.com
+youtube-nocookie.com
+youtubei.googleapis.com
+googlevideo.com
+ytimg.com
+youtu.be
